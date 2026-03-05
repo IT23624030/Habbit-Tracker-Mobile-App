@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Primary App Colors -->
+    <color name="colorPrimary">#4F46E5</color>
+    <color name="colorPrimaryDark">#3730A3</color>
+    <color name="colorAccent">#6366F1</color>
+
+    <!-- Background Colors -->
+    <color name="backgroundLight">#F8F9FA</color>
+    <color name="backgroundWhite">#FFFFFF</color>
+    <color name="backgroundGray">#E5E7EB</color>
+    <color name="cardBackground">#FFFFFF</color>
+    <color name="colorCardBackground">#F9FAFB</color>
+    <color name="colorTextFieldBackground">#F8FAFC</color>
+    <color name="emojiBackground">#EEF2FF</color>
+    <color name="backgroundGradientStart">#1E1B4B</color>
+    <color name="backgroundGradientEnd">#312E81</color>
+
+    <!-- Text Colors -->
+    <color name="textPrimary">#1F2937</color>
+    <color name="textSecondary">#6B7280</color>
+    <color name="textHint">#9CA3AF</color>
+    <color name="textWhite">#FFFFFF</color>
+    <color name="textLight">#B3FFFFFF</color>
+    <color name="textMuted">#7F8C8D</color>
+    <color name="textBlue">#74B9FF</color>
+
+    <!-- Mood / Status Colors -->
+    <color name="moodExcellent">#10B981</color>
+    <color name="moodGood">#60A5FA</color>
+    <color name="moodOkay">#FBBF24</color>
+    <color name="moodBad">#F59E0B</color>
+    <color name="moodTerrible">#EF4444</color>
+    <color name="statusComplete">#10B981</color>
+    <color name="statusPending">#E5E7EB</color>
+
+    <!-- Buttons & Progress -->
+    <color name="buttonBackground">#4F46E5</color>
+    <color name="buttonText">#FFFFFF</color>
+    <color name="colorProgress">#4FC3F7</color>
+    <color name="colorProgressBackground">#FFFFFF33</color>
+    <color name="colorSeekBarTrack">#E0E7FF</color>
+    <color name="colorSeekBarThumb">#4F46E5</color>
+    <color name="colorSeekBarProgress">#6366F1</color>
+
+    <!-- Navigation / Icons -->
+    <color name="navActive">#4F46E5</color>
+    <color name="navInactive">#9CA3AF</color>
+    <color name="iconTint">#9CA3AF</color>
+    <color name="iconInactive">#9CA3AF</color>
+    <color name="iconActive">@color/colorPrimary</color>
+    <color name="iconTintWhite">@color/textWhite</color>
+    <color name="iconTintGray">@color/textSecondary</color>
+    <color name="colorIconBackground">#EEF2FF</color>
+
+    <!-- Cards & Highlights -->
+    <color name="cardRed">#FF6B6B</color>
+    <color name="cardTeal">#4ECDC4</color>
+    <color name="cardPurple">#A29BFE</color>
+    <color name="cardGold">#F39C12</color>
+    <color name="cardWhite">#FFFFFF</color>
+
+    <!-- Misc UI -->
+    <color name="colorDivider">#E5E7EB</color>
+    <color name="dividerColor">#E5E7EB</color>
+    <color name="colorDayInactive">#E5E7EB</color>
+    <color name="colorDayActive">#4F46E5</color>
+    <color name="switchTrack">@color/backgroundGray</color>
+    <color name="switchThumb">@color/colorPrimary</color>
+    <color name="whiteOverlay">#FFFFFF33</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Brand / Accent Colors -->
+    <color name="orangeAccent">#FF9800</color>
+    <color name="greenAccent">#4CAF50</color>
+    <color name="blueAccent">#2196F3</color>
+    <color name="purpleAccent">#9C27B0</color>
+    <color name="redAccent">#F44336</color>
+
+</resources>

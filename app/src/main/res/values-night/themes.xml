@@ -1,0 +1,23 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Lab3exam" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your dark theme here. -->
+        <item name="colorPrimary">#6366F1</item>
+        <item name="colorPrimaryVariant">#4F46E5</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#34D399</item>
+        <item name="colorSecondaryVariant">#10B981</item>
+        <item name="colorOnSecondary">#000000</item>
+        <item name="android:colorBackground">#111827</item>
+        <item name="colorOnBackground">#F9FAFB</item>
+        <item name="colorSurface">#1F2937</item>
+        <item name="colorOnSurface">#F9FAFB</item>
+        <item name="colorError">#F87171</item>
+        <item name="colorOnError">#000000</item>
+        <!-- Additional dark theme colors -->
+        <item name="android:textColorPrimary">#F9FAFB</item>
+        <item name="android:textColorSecondary">#D1D5DB</item>
+        <item name="android:statusBarColor">#111827</item>
+        <item name="android:navigationBarColor">#111827</item>
+    </style>
+</resources>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Primary App Colors for Dark Mode -->
+    <color name="colorPrimary">#6366F1</color>
+    <color name="colorPrimaryDark">#4F46E5</color>
+    <color name="colorAccent">#8B5CF6</color>
+
+    <!-- Background Colors for Dark Mode -->
+    <color name="backgroundLight">#1F2937</color>
+    <color name="backgroundWhite">#111827</color>
+    <color name="backgroundGray">#374151</color>
+    <color name="cardBackground">#1F2937</color>
+    <color name="colorCardBackground">#111827</color>
+    <color name="colorTextFieldBackground">#374151</color>
+    <color name="emojiBackground">#1E1B4B</color>
+    <color name="backgroundGradientStart">#0F172A</color>
+    <color name="backgroundGradientEnd">#1E293B</color>
+
+    <!-- Text Colors for Dark Mode -->
+    <color name="textPrimary">#F9FAFB</color>
+    <color name="textSecondary">#D1D5DB</color>
+    <color name="textHint">#6B7280</color>
+    <color name="textWhite">#F9FAFB</color>
+    <color name="textLight">#D1D5DB</color>
+    <color name="textMuted">#9CA3AF</color>
+    <color name="textBlue">#60A5FA</color>
+
+    <!-- Mood / Status Colors (keep vibrant in dark mode) -->
+    <color name="moodExcellent">#34D399</color>
+    <color name="moodGood">#60A5FA</color>
+    <color name="moodOkay">#FBBF24</color>
+    <color name="moodBad">#FB923C</color>
+    <color name="moodTerrible">#F87171</color>
+    <color name="statusComplete">#34D399</color>
+    <color name="statusPending">#374151</color>
+
+    <!-- Buttons & Progress for Dark Mode -->
+    <color name="buttonBackground">#6366F1</color>
+    <color name="buttonText">#F9FAFB</color>
+    <color name="colorProgress">#60A5FA</color>
+    <color name="colorProgressBackground">#374151</color>
+    <color name="colorSeekBarTrack">#374151</color>
+    <color name="colorSeekBarThumb">#6366F1</color>
+    <color name="colorSeekBarProgress">#8B5CF6</color>
+
+    <!-- Navigation / Icons for Dark Mode -->
+    <color name="navActive">#6366F1</color>
+    <color name="navInactive">#6B7280</color>
+    <color name="iconTint">#6B7280</color>
+    <color name="iconInactive">#6B7280</color>
+    <color name="iconActive">@color/colorPrimary</color>
+    <color name="iconTintWhite">@color/textWhite</color>
+    <color name="iconTintGray">@color/textSecondary</color>
+    <color name="colorIconBackground">#1E1B4B</color>
+
+    <!-- Cards & Highlights for Dark Mode -->
+    <color name="cardRed">#DC2626</color>
+    <color name="cardTeal">#0D9488</color>
+    <color name="cardPurple">#7C3AED</color>
+    <color name="cardGold">#D97706</color>
+    <color name="cardWhite">#1F2937</color>
+
+    <!-- Misc UI for Dark Mode -->
+    <color name="colorDivider">#374151</color>
+    <color name="dividerColor">#374151</color>
+    <color name="colorDayInactive">#374151</color>
+    <color name="colorDayActive">#6366F1</color>
+    <color name="switchTrack">@color/backgroundGray</color>
+    <color name="switchThumb">@color/colorPrimary</color>
+    <color name="whiteOverlay">#FFFFFF1A</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Brand / Accent Colors for Dark Mode -->
+    <color name="orangeAccent">#FB923C</color>
+    <color name="greenAccent">#34D399</color>
+    <color name="blueAccent">#60A5FA</color>
+    <color name="purpleAccent">#A78BFA</color>
+    <color name="redAccent">#F87171</color>
+
+</resources>

@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- App Info -->
+    <string name="app_name">Habit and Mood Tracker</string>
+
+    <!-- General Buttons -->
+    <string name="btn_back">Back</string>
+    <string name="btn_save_mood">Save Todays Mood</string>
+    <string name="btn_add_habit">Add Habit</string>
+    <string name="btn_create_habit">Create New Habit</string>
+    <string name="start_button">Start</string>
+    <string name="view_details">View details</string>
+
+    <!-- Main Images / Descriptions -->
+    <string name="image_description">Main Image</string>
+
+    <!-- Header / Dashboard -->
+    <string name="header_title">💧 Daily Reminders</string>
+    <string name="header_subtitle">Stay hydrated and complete your habits</string>
+    <string name="notification_settings">Notification Settings</string>
+
+    <!-- Hydration Card -->
+    <string name="hydration_title">💧 Hydration Goal</string>
+    <string name="hydration_progress">6/8 glasses</string>
+    <string name="add_water_button">💧 ADD GLASS OF WATER</string>
+
+    <!-- Habit Reminders -->
+    <string name="habit_reminder_title">🔔 Todays Habit Reminders</string>
+    <string name="habit_drink_water">Drink Water</string>
+    <string name="habit_frequency">⏰ Every 2 hours</string>
+
+    <!-- Feeling / Mood Screen -->
+    <string name="feeling_title">How are you feeling?</string>
+    <string name="feeling_subtitle">Track your daily mood and emotions</string>
+    <string name="today_label">Today</string>
+    <string name="select_your_mood">Select Your Mood</string>
+    <string name="mood_excellent">Excellent</string>
+    <string name="mood_good">Good</string>
+    <string name="mood_okay">Okay</string>
+    <string name="mood_bad">Bad</string>
+    <string name="mood_terrible">Terrible</string>
+    <string name="notes_title">How was your day?</string>
+    <string name="notes_hint">Write about your day, feelings, or thoughts...</string>
+
+    <!-- Mood Cards / Statistics -->
+    <string name="stats_title">This Weeks Mood</string>
+    <string name="stats_day_streak">Day Streak</string>
+    <string name="stats_avg_mood">Avg Mood</string>
+    <string name="total_days_label">Total Days</string>
+    <string name="day_streak_label">Day Streak</string>
+    <string name="weekly_mood_title">📈 Weekly Mood Trend</string>
+    <string name="weekly_mood_period">Last 7 days</string>
+    <string name="mood_distribution_title">🥧 Mood Distribution</string>
+    <string name="recent_moods_title">📝 Recent Moods</string>
+    <string name="no_moods_message">No mood entries yet. Start tracking your mood! 😊</string>
+    <string name="motivational_quote">Every day is a new opportunity to feel amazing!</string>
+
+    <!-- Habit Builder / Create Habit -->
+    <string name="header_new_habit_title">Create New Habit</string>
+    <string name="header_new_habit_subtitle">Build a positive routine</string>
+    <string name="habit_name_title">Habit Name</string>
+    <string name="habit_name_hint">Enter your habit name</string>
+    <string name="repeat_schedule_title">Repeat Schedule</string>
+    <string name="repeat_schedule_subtitle">Select days to repeat</string>
+    <string name="monday_short">M</string>
+    <string name="tuesday_short">T</string>
+    <string name="wednesday_short">W</string>
+    <string name="thursday_short">T</string>
+    <string name="friday_short">F</string>
+    <string name="saturday_short">S</string>
+    <string name="sunday_short">S</string>
+    <string name="priority_title">Priority Level</string>
+    <string name="priority_label">Priority Level:</string>
+    <string name="priority_low">Very Low</string>
+    <string name="priority_medium">Medium</string>
+    <string name="priority_high">High</string>
+    <string name="priority_very_high">Very High</string>
+    <string name="choose_icon_title">Choose Icon</string>
+    <string name="choose_icon_subtitle">Select an icon that represents your habit</string>
+    <string name="icon_heart_desc">Heart Icon</string>
+    <string name="icon_star_desc">Star Icon</string>
+    <string name="icon_thumbup_desc">Thumb Up Icon</string>
+    <string name="icon_book_desc">Book Icon</string>
+    <string name="icon_person_desc">Person Icon</string>
+    <string name="icon_face_desc">Face Icon</string>
+    <string name="icon_food_desc">Food Icon</string>
+    <string name="icon_clock_desc">Clock Icon</string>
+    <string name="icon_sun_desc">Sun Icon</string>
+    <string name="icon_settings_desc">Settings Icon</string>
+    <string name="icon_trending_desc">Trending Icon</string>
+    <string name="icon_spa_desc">Spa Icon</string>
+    <string name="icon_flag_desc">Flag Icon</string>
+    <string name="create_habit_button">Create New Habit</string>
+
+    <!-- Habit Details -->
+    <string name="title_habit_details">Habit Details</string>
+    <string name="subtitle_habit_details">Track your progress</string>
+    <string name="habit_name_default">Go for a walk</string>
+    <string name="habit_repeat">Repeat: Daily</string>
+    <string name="habit_priority">Priority: Very Low</string>
+    <string name="section_statistics">📊 Statistics</string>
+    <string name="label_created">Created</string>
+    <string name="label_total">Total</string>
+    <string name="label_total_completed">Total Completed</string>
+    <string name="section_week_progress">📅 This Weeks Progress</string>
+    <string name="label_not_completed">Not Completed</string>
+    <string name="action_edit_habit">Edit Habit</string>
+    <string name="action_delete_habit">Delete Habit</string>
+
+    <!-- Settings -->
+    <string name="settings_title">⚙️ Settings</string>
+    <string name="settings_subtitle">Customize your experience</string>
+    <string name="profile_name">Roshini Wijesinghe</string>
+    <string name="profile_tagline">Habit Tracker Enthusiast</string>
+    <string name="section_general">General</string>
+    <string name="section_privacy">Data and amp; Privacy</string>
+    <string name="section_about">About</string>
+    <string name="notifications_title">Notifications</string>
+    <string name="notifications_desc">Daily reminders and alerts</string>
+    <string name="darkmode_title">Dark Mode</string>
+    <string name="darkmode_desc">Switch to dark theme</string>
+    <string name="language_title">Language</string>
+    <string name="language_desc">Select your preferred language</string>
+    <string name="language_default">English</string>
+    <string name="backup_title">Backup Data</string>
+    <string name="backup_desc">Save your habits to cloud</string>
+    <string name="clear_data_title">Clear Data</string>
+    <string name="clear_data_desc">Delete all habit data</string>
+    <string name="app_version_title">App Version</string>
+    <string name="app_version_value">1.0.0</string>
+
+    <!-- Navigation Bar -->
+    <string name="nav_statistics">Statistics</string>
+    <string name="nav_reminders">Reminders</string>
+    <string name="nav_feeling">Feeling</string>
+    <string name="nav_habits">Habits</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Accessibility / Descriptions -->
+    <string name="back_button_desc">Go back</string>
+    <string name="cd_add_habit">Add new habit</string>
+    <string name="cd_nav_statistics">Go to statistics</string>
+    <string name="cd_nav_reminders">View reminders</string>
+    <string name="cd_nav_feeling">Track feelings</string>
+    <string name="cd_nav_habits">View habits</string>
+    <string name="cd_nav_settings">Open settings</string>
+
+    <!-- Generic -->
+    <string name="no_data">No data available</string>
+    <string name="loading">Loading...</string>
+
+</resources>
+
+
